@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Personal Budget Tracker</title>
+</head>
+
+<body>
+
+<h2>Personal Budget Tracker</h2>
+
+<!-- Income -->
+<h3>Income</h3>
+<input type="number" id="incomeInput" placeholder="Enter income">
+<button onclick="setIncome()">Set / Update Income</button>
+
+<!-- Expense -->
+<h3>Expense</h3>
+<input id="expName" placeholder="Expense name">
+<input type="number" id="expAmount" placeholder="Amount">
+<button onclick="addExpense()">Add Expense</button>
+
+<div id="expenseList"></div>
+
+<!-- Report -->
+<h3>Monthly Report</h3>
+<p>Income ₹ <span id="ti">0</span></p>
+<p>Expense ₹ <span id="te">0</span></p>
+<p>Balance ₹ <span id="bal">0</span></p>
+<p id="analysis"></p>
+
+<!-- Charts -->
+<h3>Pie Chart</h3>
+<canvas id="pie"></canvas>
+
+<h3>Bar Chart</h3>
+<canvas id="bar"></canvas>
+
+<!-- Export -->
+<h3>Export</h3>
+<button onclick="exportCSV()">Export Excel</button>
+<button onclick="window.print()">Export PDF</button>
+
+<!-- Theme -->
+<h3>Theme</h3>
+<select onchange="theme(this.value)">
+  <option>Blue</option>
+  <option>Purple</option>
+  <option>Green</option>
+</select>
+
+<hr>
+
+<footer>
+<p>© 2026 Personal Budget Tracker</p>
+<p>Created by <b>Sanjay K</b></p>
+</footer>
+
+</body>
+</html>
